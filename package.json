@@ -56,8 +56,8 @@
   "scripts": {
     "test": "yarn jest",
     "test:size": "yarn build && yarn size-limit",
-    "prettier:write": "yarn prettier --debug-check src/** test/**",
-    "prettier:check": "yarn prettier --write src/** test/**",
+    "prettier:write": "yarn prettier --write src/** test/**",
+    "prettier:check": "yarn prettier --check src/** test/**",
     "typescript:check": "tsc --noEmit",
     "validate": "yarn prettier:check && yarn typescript:check",
     "build:clean": "rimraf dist",
